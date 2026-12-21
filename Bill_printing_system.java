@@ -29,19 +29,19 @@ public class Bill_printing_system {
 		double flour=120.00;
 		double soap=160.00;
 		
-		System.out.print("Basmathi Qty(KG) - ");
+		System.out.print("Basmathi Qty(KG) -	");
 		int basmathiQty=scan.nextInt();
-		System.out.print("Dhal Qty(KG) - ");
+		System.out.print("Dhal Qty(KG) -	");
 		int dhalQty=scan.nextInt();
-		System.out.print("Sugar Qty(KG) - ");
+		System.out.print("Sugar Qty(KG) -	");
 		int sugarQty=scan.nextInt();
-		System.out.print("Higland Qty - ");
+		System.out.print("Higland Qty -	");
 		int higlandQty=scan.nextInt();
-		System.out.print("Youghurt Qty - ");
+		System.out.print("Youghurt Qty -	");
 		int youghurtlQty=scan.nextInt();
-		System.out.print("Flour Qty(KG) - ");
+		System.out.print("Flour Qty(KG) -	");
 		int flourQty=scan.nextInt();
-		System.out.print("Soap Qty - ");
+		System.out.print("Soap Qty -	");
 		int soapQty=scan.nextInt();
 		
 	}
