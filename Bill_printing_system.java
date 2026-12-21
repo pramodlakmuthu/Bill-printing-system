@@ -1,5 +1,5 @@
 
-
+import java.util.*;
 public class Bill_printing_system {
 	
 	public static void main (String[] args) {
@@ -12,6 +12,13 @@ public class Bill_printing_system {
 		System.out.println("    \\/  \\/ \\___|_|\\___\\___/|_| |_| |_|\\___| \\___\\___/  |_|_|  |_|\\__,_|_|   \\__| \n");
 		System.out.println("\n================================================================================== \n");
 		System.out.println();
+		
+		Scanner scan=new Scanner(System.in);
+		System.out.print("Enter Customer Phone Number - ");
+		String phoneNumber=scan.nextLine();
+		System.out.print("Enter Customer Name - ");
+		String name=scan.nextLine();
+		
 	}
 }
 
