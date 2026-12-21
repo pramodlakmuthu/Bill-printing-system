@@ -18,6 +18,31 @@ public class Bill_printing_system {
 		String phoneNumber=scan.nextLine();
 		System.out.print("Enter Customer Name - ");
 		String name=scan.nextLine();
+		System.out.println("\n================================================================================== \n");
+
+		
+		double Basmathi=250.00;
+		double dhal=180.00;
+		double sugar=150.00;
+		double higland=120.00;
+		double yoghurt=50.00;
+		double flour=120.00;
+		double soap=160.00;
+		
+		System.out.print("Basmathi Qty(KG) - ");
+		int basmathiQty=scan.nextInt();
+		System.out.print("Dhal Qty(KG) - ");
+		int dhalQty=scan.nextInt();
+		System.out.print("Sugar Qty(KG) - ");
+		int sugarQty=scan.nextInt();
+		System.out.print("Higland Qty - ");
+		int higlandQty=scan.nextInt();
+		System.out.print("Youghurt Qty - ");
+		int youghurtlQty=scan.nextInt();
+		System.out.print("Flour Qty(KG) - ");
+		int flourQty=scan.nextInt();
+		System.out.print("Soap Qty - ");
+		int soapQty=scan.nextInt();
 		
 	}
 }
