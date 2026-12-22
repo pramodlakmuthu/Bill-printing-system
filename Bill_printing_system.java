@@ -24,7 +24,7 @@ public class Bill_printing_system {
 		double Basmathi=250.00;
 		double dhal=180.00;
 		double sugar=150.00;
-		double higland=120.00;
+		double higland=1200.00;
 		double yoghurt=50.00;
 		double flour=120.00;
 		double soap=160.00;
@@ -44,6 +44,55 @@ public class Bill_printing_system {
 		System.out.print("Soap Qty -	");
 		int soapQty=scan.nextInt();
 		
+		double BasmathiPrice=Basmathi*basmathiQty;
+		double dhalPrice=dhal*dhalQty;
+		double sugarPrice=sugar*sugarQty;
+		double higlandPrice=higland*higlandQty;
+		double yoghurtPrice=yoghurt*youghurtlQty;
+		double flourPrice=flour*flourQty;
+		double soapPrice=soap*soapQty;
+		
+		double total=BasmathiPrice+dhalPrice+sugarPrice+higlandPrice+yoghurtPrice+flourPrice+soapPrice;
+		
+		double discount=total*0.1;
+		double price=total-discount;
+		
+		System.out.println("+------------------------------------------------------------------+");
+		System.out.println("|                 _   __   __           _____ _______              |"); 
+		System.out.println("|                (_) |  \\ /  |    /\\   |  __ \\__   __|             |");
+		System.out.println("|                 _  | \\   / |   /  \\  | |__) | | |                |");
+		System.out.println("|                | | | |\\ /| |  / /\\ \\ |  _  /  | |                |");
+		System.out.println("|                | | | |   | | / ____ \\| | \\ \\  | |                |");
+		System.out.println("|                |_| |_|   |_|/_/    \\_\\_|  \\_\\ |_|                |");
+		System.out.println("|                     225,Galle Road,Panadura.                     |");
+		System.out.println("|                                                                  |");
+		System.out.println("+------------------------------------------------------------------+");
+		System.out.printf("|                            #Tel  :%-31s| \n",phoneNumber);
+		System.out.printf("|                            #Name :%-31s| \n",name);
+		System.out.println("+--------------+------------+-----------------+--------------------+");
+		System.out.println("|              |    QTY     |     Unit Price  |          Price     |");
+		System.out.println("+--------------+------------+-----------------+--------------------+");
+		System.out.printf ("|   %-9s  |    %-8d|      %-11.2f|       %-13.2f|\n","#Basmathi" ,basmathiQty, Basmathi, BasmathiPrice);
+		System.out.println("|              |            |                 |                    |");
+		System.out.printf ("|   %-9s  |    %-8d|      %-11.2f|       %-13.2f|\n","#Dhal", dhalQty, dhal, dhalPrice);
+		System.out.println("|              |            |                 |                    |");
+		System.out.printf ("|   %-9s  |    %-8d|      %-11.2f|       %-13.2f|\n","#Sugar", sugarQty, sugar, sugarPrice);
+		System.out.println("|              |            |                 |                    |");
+		System.out.printf ("|   %-9s  |    %-8d|      %-11.2f|       %-13.2f|\n","#Highland", higlandQty, higland, higlandPrice);
+		System.out.println("|              |            |                 |                    |");
+		System.out.printf ("|   %-9s  |    %-8d|      %-11.2f|       %-13.2f|\n","#Yoghurt", youghurtlQty, yoghurt, yoghurtPrice);
+		System.out.println("|              |            |                 |                    |");
+		System.out.printf ("|   %-9s  |    %-8d|      %-11.2f|       %-13.2f|\n","#flour", flourQty, flour, flourPrice);
+		System.out.println("|              |            |                 |                    |");
+		System.out.printf ("|   %-9s  |    %-8d|      %-11.2f|       %-13.2f|\n","#Soap", soapQty, soap, soapPrice);
+		System.out.println("|              |            |                 |                    |");
+		System.out.println("+--------------+------------+-----------------+--------------------+");
+		System.out.printf("|                           |  Total          |    %-16.2f|\n",total);
+		System.out.println("|                           +-----------------+--------------------+");
+		System.out.printf("|                           |  Discount(10%%)  |    %-16.2f|\n",discount);
+		System.out.println("|                           +-----------------+--------------------+");
+		System.out.printf("|                           |  Price          |    %-16.2f|\n",price);
+		System.out.println("+---------------------------+-----------------+--------------------+");
+		
 	}
 }
-
